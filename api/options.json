@@ -1,0 +1,89 @@
+{
+  "brand": [
+    "Alfa Romeo",
+    "Audi",
+    "BMW",
+    "Citroen",
+    "Dacia",
+    "Fiat",
+    "Ford",
+    "Honda",
+    "Kia",
+    "Lexus",
+    "Mazda",
+    "Mercedes-Benz",
+    "Mini",
+    "Mitsubishi",
+    "Nissan",
+    "Opel",
+    "Peugeot",
+    "Porsche",
+    "Renault",
+    "SEAT",
+    "Subaru",
+    "Suzuki",
+    "Tesla",
+    "Toyota",
+    "Volkswagen"
+  ],
+  "fuel": [
+    "diesel",
+    "electric",
+    "hybrid",
+    "petrol"
+  ],
+  "paint_color": [
+    "beige",
+    "black",
+    "blue",
+    "brown",
+    "green",
+    "grey",
+    "orange",
+    "red",
+    "silver",
+    "white"
+  ],
+  "car_type": [
+    "convertible",
+    "coupe",
+    "estate",
+    "hatchback",
+    "sedan",
+    "suv"
+  ],
+  "has_gps": [
+    "false",
+    "true"
+  ],
+  "has_air_conditioning": [
+    "false",
+    "true"
+  ],
+  "automatic": [
+    "false",
+    "true"
+  ],
+  "has_speed_regulator": [
+    "false",
+    "true"
+  ],
+  "winter_tires": [
+    "false",
+    "true"
+  ],
+  "_ranges": {
+    "mileage": {
+      "min": 5000.0,
+      "max": 122221.0
+    },
+    "date_of_first_registration": {
+      "min": 1970.0,
+      "max": 1970.0
+    },
+    "engine_power": {
+      "min": 45.0,
+      "max": 1018.0
+    }
+  }
+}
