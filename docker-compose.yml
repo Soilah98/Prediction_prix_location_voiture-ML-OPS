@@ -1,0 +1,30 @@
+services:
+  api:
+    build: ./api
+    env_file: .env
+    environment:
+      MLFLOW_TRACKING_URI: http://host.docker.internal:5000
+      MODEL_URI: models:/rental-car-pricing@champion
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    expose:
+      - "8000"            # interne seulement, non publié sur Internet
+    
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 60s
+
+  app:
+    build: ./app
+    environment:
+      API_URL: http://api:8000
+    ports:
+      - "8501:8501"
+    depends_on:
+      api:
+        condition: service_healthy
+    mem_limit: 500m
+    restart: unless-stopped
